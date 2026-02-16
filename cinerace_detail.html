@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CINERACE 상영 상세</title>
+<style>
+body{
+  margin:0;
+  font-family:'Apple SD Gothic Neo',sans-serif;
+  background:#111;
+  color:#fff;
+}
+.sidebar{
+  width:220px;
+  background:#fff;
+  color:#000;
+  height:100vh;
+  position:fixed;
+  padding:30px 20px;
+  box-sizing:border-box;
+}
+.logo{
+  font-size:28px;
+  font-weight:800;
+  color:#e60012;
+  margin-bottom:40px;
+}
+.menu div{
+  margin:18px 0;
+  font-size:14px;
+  color:#444;
+}
+.main{
+  margin-left:220px;
+  min-height:100vh;
+  background:linear-gradient(135deg,#8b1e1e,#1a1a1a);
+  padding:40px;
+  box-sizing:border-box;
+}
+.top-tabs{
+  display:flex;
+  gap:10px;
+  margin-bottom:30px;
+}
+.tab{
+  padding:10px 24px;
+  border-radius:25px;
+  background:rgba(255,255,255,0.15);
+  font-size:14px;
+}
+.tab.active{
+  background:#ff3b30;
+}
+.detail-layout{
+  display:flex;
+  gap:40px;
+}
+.poster{
+  width:300px;
+  height:420px;
+  background:rgba(255,255,255,0.1);
+  border-radius:20px;
+}
+.detail-card{
+  flex:1;
+  background:rgba(255,255,255,0.08);
+  padding:30px;
+  border-radius:20px;
+  backdrop-filter:blur(8px);
+}
+.detail-card h2{
+  margin-top:0;
+  font-size:24px;
+}
+.meta{
+  margin:15px 0;
+  color:#ddd;
+  font-size:14px;
+}
+.badge{
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:20px;
+  background:#000;
+  font-size:13px;
+  margin-right:10px;
+}
+.button-primary{
+  padding:12px 24px;
+  border-radius:10px;
+  border:none;
+  background:#ff3b30;
+  color:#fff;
+  cursor:pointer;
+  font-size:15px;
+}
+.section-box{
+  margin-top:40px;
+  background:rgba(255,255,255,0.06);
+  padding:25px;
+  border-radius:18px;
+}
+.section-box h4{
+  margin-top:0;
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="logo">CGV</div>
+  <div class="menu">
+    <div>홈</div>
+    <div>예매·예약</div>
+    <div>매장</div>
+    <div><strong>CINERACE</strong></div>
+    <div>특별관</div>
+  </div>
+</div>
+
+<div class="main">
+
+  <div class="top-tabs">
+    <div class="tab">영화</div>
+    <div class="tab active">CINERACE</div>
+  </div>
+
+  <div class="detail-layout">
+
+    <div class="poster"></div>
+
+    <div class="detail-card">
+      <h2>환승연애 정주행 상영</h2>
+      <div class="meta">9-10화 상영 | 🎉 리액션 상영</div>
+      <div class="meta">📍 CGV 강남 | 🕗 금요일 20:00</div>
+      <div class="meta">소음 허용 / 리액션 자유 / 간단 간식 가능</div>
+
+      <div style="margin:20px 0; display:flex; justify-content:space-between; align-items:center;">
+        <span class="badge">27명 신청</span>
+        <button class="button-primary">예매하기</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section-box">
+    <h4>상영 안내</h4>
+    <p>본 상영은 일반 영화 관람과 달리 관객 간 리액션이 허용됩니다.</p>
+    <p>지정 좌석제로 운영되며 상영 10분 전 입장 바랍니다.</p>
+  </div>
+
+  <div class="section-box">
+    <h4>나의 참여 기록</h4>
+    <p>🎉 리액션 상영 2회 참여</p>
+    <p>🎧 몰입 상영 1회 참여</p>
+  </div>
+
+</div>
+
+</body>
+</html>

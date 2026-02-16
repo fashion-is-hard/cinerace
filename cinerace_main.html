@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CGV CINERACE</title>
+<style>
+body{
+  margin:0;
+  font-family:'Apple SD Gothic Neo',sans-serif;
+  background:#111;
+  color:#fff;
+}
+.sidebar{
+  width:220px;
+  background:#fff;
+  color:#000;
+  height:100vh;
+  position:fixed;
+  padding:30px 20px;
+  box-sizing:border-box;
+}
+.logo{
+  font-size:28px;
+  font-weight:800;
+  color:#e60012;
+  margin-bottom:40px;
+}
+.menu div{
+  margin:18px 0;
+  font-size:14px;
+  color:#444;
+}
+.main{
+  margin-left:220px;
+  min-height:100vh;
+  background:linear-gradient(135deg,#8b1e1e,#1a1a1a);
+  padding:40px;
+  box-sizing:border-box;
+}
+.top-tabs{
+  display:flex;
+  gap:10px;
+  margin-bottom:30px;
+}
+.tab{
+  padding:10px 24px;
+  border-radius:25px;
+  background:rgba(255,255,255,0.15);
+  font-size:14px;
+  cursor:pointer;
+}
+.tab.active{
+  background:#ff3b30;
+}
+.section-title{
+  font-size:18px;
+  margin:30px 0 15px 0;
+}
+.card-row{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.card{
+  background:rgba(255,255,255,0.08);
+  padding:20px;
+  border-radius:18px;
+  width:260px;
+  backdrop-filter:blur(6px);
+  transition:0.2s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+.card h4{
+  margin:0 0 8px 0;
+  font-size:16px;
+}
+.card p{
+  font-size:13px;
+  color:#ddd;
+  margin:4px 0;
+}
+.badge{
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:20px;
+  background:#000;
+  font-size:13px;
+}
+.button{
+  padding:10px 18px;
+  border-radius:10px;
+  border:none;
+  background:#ff3b30;
+  color:#fff;
+  cursor:pointer;
+  font-size:14px;
+}
+.mode-grid{
+  display:flex;
+  gap:20px;
+}
+.mode{
+  flex:1;
+  background:rgba(255,255,255,0.1);
+  padding:25px;
+  border-radius:18px;
+  text-align:center;
+  cursor:pointer;
+  transition:0.2s;
+}
+.mode:hover{
+  background:#ff3b30;
+}
+.mode h3{
+  margin:0 0 10px 0;
+  font-size:16px;
+}
+.mode p{
+  font-size:13px;
+  color:#ddd;
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <div class="logo">CGV</div>
+  <div class="menu">
+    <div>홈</div>
+    <div>예매·예약</div>
+    <div>매장</div>
+    <div><strong>CINERACE</strong></div>
+    <div>특별관</div>
+  </div>
+</div>
+
+<div class="main">
+
+  <div class="top-tabs">
+    <div class="tab">영화</div>
+    <div class="tab active">CINERACE</div>
+  </div>
+
+  <div class="section-title">관람 모드를 선택하세요</div>
+  <div class="mode-grid">
+    <div class="mode">
+      <h3>🎉 리액션 상영</h3>
+      <p>함께 웃고 떠드는 상영</p>
+    </div>
+    <div class="mode">
+      <h3>🎧 몰입 상영</h3>
+      <p>헤드폰으로 조용히 집중</p>
+    </div>
+    <div class="mode">
+      <h3>🍕 간식 상영</h3>
+      <p>자유로운 음식 동반 상영</p>
+    </div>
+  </div>
+
+  <div class="section-title">이번 주 정주행 상영회</div>
+  <div class="card-row">
+
+    <div class="card">
+      <h4>환승연애 정주행</h4>
+      <p>9-10화 상영</p>
+      <p>CGV 강남 | 금요일 20:00</p>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+        <span class="badge">27명 신청</span>
+        <button class="button" onclick="location.href='cinerace_detail.html'">예매하기</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h4>대탈출 추리 특집</h4>
+      <p>3-4화 상영</p>
+      <p>CGV 홍대 | 토요일 18:00</p>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+        <span class="badge">19명 신청</span>
+        <button class="button">예매하기</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h4>직장인 힐링 드라마</h4>
+      <p>1-2화 상영</p>
+      <p>CGV 여의도 | 목요일 21:00</p>
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+        <span class="badge">34명 신청</span>
+        <button class="button">예매하기</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
